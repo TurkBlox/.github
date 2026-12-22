@@ -4,11 +4,11 @@ TürkBlox, Türkçe bir oyun platformu. Topluluğun yaptığı oyunları oynar, 
 
 ### Başla
 
-| | |
-| :-- | :-- |
-| **[Siteye gir](https://www.trkblx.lol)** | Hesabını aç, oyunlara göz at |
-| **[İndir](https://www.trkblx.lol/download)** | Windows ve Android |
-| **[Discord'a katıl](https://discord.gg/trblox)** | Duyurular, yardım ve sohbet |
+<table>
+<tr><td><b><a href="https://www.trkblx.lol">Siteye gir</a></b></td><td>Hesabını aç, oyunlara göz at</td></tr>
+<tr><td><b><a href="https://www.trkblx.lol/download">İndir</a></b></td><td>Windows ve Android</td></tr>
+<tr><td><b><a href="https://discord.gg/trblox">Discord'a katıl</a></b></td><td>Duyurular, yardım ve sohbet</td></tr>
+</table>
 
 ### Güvenlik
 
